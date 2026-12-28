@@ -15,7 +15,7 @@
 
 declare(strict_types=1);
 
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as HttpResponseCode;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum as HttpResponseCode;
 use Phpolar\ModelResolver\ModelResolverInterface;
 use PhpContrib\Authenticator\AuthenticatorInterface;
 use Phpolar\HttpRequestProcessor\RequestProcessorInterface;

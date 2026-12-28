@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Phpolar\Phpolar\Http;
 
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum as MimeType;
+use Phpolar\Phpolar\Enums\MimeTypeEnum as MimeType;
 
 /**
  * A collection of information that is intended to

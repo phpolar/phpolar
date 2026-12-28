@@ -9,9 +9,9 @@ use Closure;
 use DateTimeImmutable;
 use Laminas\HttpHandlerRunner\Emitter\EmitterInterface;
 use Laminas\HttpHandlerRunner\Emitter\SapiEmitter;
-use PhpCommonEnums\HttpMethod\Enumeration\HttpMethodEnum;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum;
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum;
+use Phpolar\Phpolar\Enums\HttpMethodEnum;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum;
+use Phpolar\Phpolar\Enums\MimeTypeEnum;
 use PhpContrib\Http\Message\ResponseFilterInterface;
 use Phpolar\CsrfProtection\CsrfToken;
 use Phpolar\CsrfProtection\Http\CsrfProtectionRequestHandler;
@@ -108,7 +108,7 @@ final class AppTest extends TestCase
         $config[StreamFactoryInterface::class] = new StreamFactoryStub("+w");
         $config[MiddlewareQueueRequestHandler::class] = $handler;
         $config[DiTokens::RESPONSE_EMITTER] = new SapiEmitter();
-        $config[self::ERROR_HANDLER_404] = new class () implements RequestHandlerInterface {
+        $config[self::ERROR_HANDLER_404] = new class() implements RequestHandlerInterface {
             public function handle(ServerRequestInterface $request): ResponseInterface
             {
                 return new ResponseStub(HttpResponseCodeEnum::NotFound->value);
@@ -179,14 +179,14 @@ final class AppTest extends TestCase
         $responseFactory = new ResponseFactoryStub();
         $streamFactory = new StreamFactoryStub("+w");
         $request = new RequestStub();
-        $csrfPreRoutingMiddleware = static fn(ArrayAccess $config) => new class ($config[CsrfProtectionRequestHandler::class]) extends CsrfRequestCheckMiddleware {
+        $csrfPreRoutingMiddleware = static fn(ArrayAccess $config) => new class($config[CsrfProtectionRequestHandler::class]) extends CsrfRequestCheckMiddleware {
             public function process(ServerRequestInterface $request, RequestHandlerInterface $handler): ResponseInterface
             {
                 return $handler->handle($request);
             }
         };
         $csrfPostRoutingMiddleware = static fn(ArrayAccess $config) =>
-        new class (
+        new class(
             $config[ResponseFilterInterface::class],
         ) extends CsrfResponseFilterMiddleware {
             public function process(ServerRequestInterface $request, RequestHandlerInterface $handler): ResponseInterface
@@ -393,8 +393,7 @@ final class AppTest extends TestCase
         $sut = App::create($this->configureContainer($container, $config));
         $this->assertSame($sut, $sut->useExceptionHandler($exceptionHandler));
 
-        $registeredHandler = set_exception_handler(static function (Throwable $error): void {
-        });
+        $registeredHandler = set_exception_handler(static function (Throwable $error): void {});
         restore_exception_handler();
         $this->assertInstanceOf(Closure::class, $registeredHandler);
         $registeredHandler($exception);

@@ -13,7 +13,7 @@ use PHPUnit\Framework\TestCase;
 #[CoversNothing]
 final class ProjectSizeTest extends TestCase
 {
-    private const PROJECT_SIZE_THRESHOLD = 19999;
+    private const PROJECT_SIZE_THRESHOLD = 45000;
     private const SRC_GLOB = "/src{/,/**/}*.php";
 
     #[Test]

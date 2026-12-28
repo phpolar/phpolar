@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Phpolar\PHpolar\Http;
 
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum as MimeType;
+use Phpolar\Phpolar\Enums\MimeTypeEnum as MimeType;
 use Phpolar\Phpolar\Http\Representations;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\TestDox;
