@@ -18,7 +18,7 @@ final readonly class Representations
      * @param MimeType[] $representations
      */
     public function __construct(
-        private array $representations,
+        public array $representations,
     ) {}
 
     /**

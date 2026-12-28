@@ -236,4 +236,21 @@ final class TargetTest extends TestCase
 
         $this->assertFalse($result);
     }
+
+    #[TestDox("Shall expose the configured HTTP method and representations as public properties")]
+    public function testk(): void
+    {
+        $representations = new Representations([MimeType::ApplicationJson]);
+        $requestProcessorStub = $this->createStub(RequestProcessorInterface::class);
+
+        $sut = new Target(
+            location: "/people",
+            method: HttpMethod::Post,
+            representations: $representations,
+            requestProcessor: $requestProcessorStub,
+        );
+
+        $this->assertSame(HttpMethod::Post, $sut->method);
+        $this->assertSame($representations, $sut->representations);
+    }
 }

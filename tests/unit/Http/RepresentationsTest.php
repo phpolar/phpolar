@@ -35,4 +35,14 @@ final class RepresentationsTest extends TestCase
 
         $this->assertFalse($result);
     }
+
+    #[TestDox("Shall expose the configured representations as a public property")]
+    public function testc(): void
+    {
+        $representations = [MimeType::ApplicationEpubZip, MimeType::ApplicationGzip];
+
+        $sut = new Representations($representations);
+
+        $this->assertSame($representations, $sut->representations);
+    }
 }

@@ -30,8 +30,8 @@ final readonly class Target
 
     public function __construct(
         public string $location,
-        private HttpMethod $method,
-        private Representations $representations,
+        public HttpMethod $method,
+        public Representations $representations,
         public RequestProcessorInterface $requestProcessor,
     ) {
         $this->accepted = [
