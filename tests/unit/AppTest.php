@@ -9,9 +9,9 @@ use Closure;
 use DateTimeImmutable;
 use Laminas\HttpHandlerRunner\Emitter\EmitterInterface;
 use Laminas\HttpHandlerRunner\Emitter\SapiEmitter;
-use PhpCommonEnums\HttpMethod\Enumeration\HttpMethodEnum;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum;
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum;
+use Phpolar\Phpolar\Enums\HttpMethodEnum;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum;
+use Phpolar\Phpolar\Enums\MimeTypeEnum;
 use PhpContrib\Http\Message\ResponseFilterInterface;
 use Phpolar\CsrfProtection\CsrfToken;
 use Phpolar\CsrfProtection\Http\CsrfProtectionRequestHandler;
@@ -393,8 +393,7 @@ final class AppTest extends TestCase
         $sut = App::create($this->configureContainer($container, $config));
         $this->assertSame($sut, $sut->useExceptionHandler($exceptionHandler));
 
-        $registeredHandler = set_exception_handler(static function (Throwable $error): void {
-        });
+        $registeredHandler = set_exception_handler(static function (Throwable $error): void {});
         restore_exception_handler();
         $this->assertInstanceOf(Closure::class, $registeredHandler);
         $registeredHandler($exception);

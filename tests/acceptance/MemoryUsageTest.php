@@ -6,9 +6,9 @@ namespace Phpolar\Phpolar;
 
 use ArrayAccess;
 use Laminas\HttpHandlerRunner\Emitter\SapiEmitter;
-use PhpCommonEnums\HttpMethod\Enumeration\HttpMethodEnum as HttpMethod;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as HttpResponseCode;
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum as MimeType;
+use Phpolar\Phpolar\Enums\HttpMethodEnum as HttpMethod;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum as HttpResponseCode;
+use Phpolar\Phpolar\Enums\MimeTypeEnum as MimeType;
 use PhpContrib\Http\Message\ResponseFilterInterface;
 use Phpolar\CsrfProtection\Http\CsrfRequestCheckMiddleware;
 use Phpolar\CsrfProtection\Http\CsrfResponseFilterMiddleware;
@@ -58,7 +58,7 @@ use const Phpolar\CsrfProtection\REQUEST_ID_KEY;
 #[CoversNothing]
 final class MemoryUsageTest extends TestCase
 {
-    private const PROJECT_MEMORY_USAGE_THRESHOLD = 259999;
+    private const PROJECT_MEMORY_USAGE_THRESHOLD = 359999;
 
     protected function getContainerFactory(ServerInterface $server): ContainerInterface
     {

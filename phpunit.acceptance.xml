@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
-  bootstrap="vendor/autoload.php" executionOrder="depends,defects" cacheResult="false"
+  bootstrap="vendor/autoload.php" recordTestRunHistory="false"
   beStrictAboutOutputDuringTests="true" failOnRisky="true" failOnWarning="false" colors="true"
   testdox="true" cacheDirectory=".phpunit.cache">
   <testsuites>
-    <testsuite name="default">
-      <directory>tests/acceptance</directory>
-    </testsuite>
     <testsuite name="acceptance">
       <directory>tests/acceptance</directory>
     </testsuite>

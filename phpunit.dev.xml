@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
-  bootstrap="vendor/autoload.php" executionOrder="depends,defects"
+  bootstrap="vendor/autoload.php" executionOrder="defects"
   beStrictAboutOutputDuringTests="true" failOnRisky="true" failOnWarning="false" colors="true"
   cacheDirectory=".phpunit.cache" requireCoverageMetadata="true"
   beStrictAboutCoverageMetadata="true">
   <testsuites>
-    <testsuite name="default">
-      <directory>tests/unit</directory>
-    </testsuite>
     <testsuite name="acceptance">
       <directory>tests/acceptance</directory>
     </testsuite>

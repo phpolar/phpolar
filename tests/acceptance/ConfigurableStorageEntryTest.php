@@ -18,7 +18,7 @@ use PHPUnit\Framework\Attributes\TestDox;
 use PHPUnit\Framework\TestCase;
 use Stringable;
 
-use const Phpolar\Phpolar\Tests\ENTITY_NAME_TEST_CASE;
+const ENTITY_NAME_TEST_CASE = "FAKE NAME";
 
 #[TestDox("Configurable, Storable Object (Model)")]
 #[CoversNothing]

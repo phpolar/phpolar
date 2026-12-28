@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Phpolar\Phpolar\Http;
 
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as HttpResponseCode;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum as HttpResponseCode;
 use Phpolar\HttpRequestProcessor\RequestProcessorExecutorInterface;
 use Phpolar\ModelResolver\ModelResolverInterface;
 use Phpolar\PropertyInjectorContract\PropertyInjectorInterface;

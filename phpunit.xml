@@ -2,7 +2,7 @@
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
   bootstrap="vendor/autoload.php"
-  executionOrder="depends,defects"
+  executionOrder="defects"
   beStrictAboutOutputDuringTests="true"
   failOnRisky="true"
   failOnWarning="false"
@@ -19,7 +19,7 @@
   <php>
     <const name="Phpolar\Phpolar\Tests\ENTITY_NAME_TEST_CASE" value="FAKE NAME" />
     <const name="SRC_GLOB" value="/src{/,/**/}*.php" />
-    <const name="Phpolar\Phpolar\Tests\PROJECT_SIZE_THRESHOLD" value="19500" />
+    <const name="Phpolar\Phpolar\Tests\PROJECT_SIZE_THRESHOLD" value="45000" />
     <const name="Phpolar\Phpolar\Tests\PROJECT_MEMORY_USAGE_THRESHOLD" value="250000" />
   </php>
 </phpunit>

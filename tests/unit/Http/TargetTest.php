@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Phpolar\Phpolar\Http;
 
-use PhpCommonEnums\HttpMethod\Enumeration\HttpMethodEnum as HttpMethod;
-use PhpCommonEnums\HttpResponseCode\Enumeration\HttpResponseCodeEnum as HttpResponseCode;
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum as MimeType;
+use Phpolar\Phpolar\Enums\HttpMethodEnum as HttpMethod;
+use Phpolar\Phpolar\Enums\HttpResponseCodeEnum as HttpResponseCode;
+use Phpolar\Phpolar\Enums\MimeTypeEnum as MimeType;
 use Phpolar\HttpRequestProcessor\RequestProcessorInterface;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\TestDox;
